@@ -3,4 +3,4 @@
 
 ___[[RX5808 SPI mod|RX5808_spi_mod]]___
 
-[[SOFTWARE section|sw_sec]]
+[[SOFTWARE section|SOFTWARE section]]
