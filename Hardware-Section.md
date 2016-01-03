@@ -1,1 +1,1 @@
-#Hardware Section
+##Schematic of the scanner
