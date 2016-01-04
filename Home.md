@@ -7,3 +7,7 @@ Use the sidebar to enter the different sections of the wiki.
 ===2015===
 
 prova
+
+[Foo](#foo)
+
+# Foo
