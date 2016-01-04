@@ -1,6 +1,7 @@
 The goal of this project is to develop a simple "scanner", The idea is to change channel on which the RX module is receiving by the Arduino and measures the RSSI (Received Signal Strength Intensity) of each 5.8ghz channel.
 
-#Connection diagram [Connection diagram] 
+!Connection diagram[Connection diagram] 
+![Connection diagram]Connection diagram 
 ##Connection diagram
 ##Getting started - SPI mod
 
