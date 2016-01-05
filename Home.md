@@ -35,8 +35,12 @@ next, close all again.
 
 ##STEP2 - Arduino connection
 
-This is the more creative step... follow the image in the [Connection diagram](Connection diagram) section and connect the Arduino and the RX module. This is what I've done, but it's only an idea and it includes some other not-documented modifications (I'm working on the TV out for the next release). 
+This is the more creative step... follow the image in the [Connection diagram](Connection diagram) section and connect the Arduino and the RX module. Remember that since Arduino is 5v powered and the logic levels of the RX modules are 3.3v you need a level shifter (maybe better than mine!).
+
 **It's important at this point to desolder the dip switch or at least cut the trace on the back of the board!**
+
+This is what I've done, but it's only an idea and it includes some other not-documented modifications (I'm working on the TV out for the next release)... and yes, it's a mess :)
+
 
 ![finished_front](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/Photos/finished_front.jpg)
 ![finished_back](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/Photos/finished_back.jpg)
