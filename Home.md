@@ -3,8 +3,11 @@ The goal of this project is to develop a simple "scanner", The idea is to change
 Stages to success:
 
 [Connection diagram](Connection diagram) - General idea
+
 [Getting started ](Getting started ) - SPI mod for the RX module
+
 [Arduino connection](Arduino connection) - Controlling the RX by the Arduino and measure the RSSI
+
 [Voltage divider](Voltage divider) - Check battery status
 
 ##Connection diagram
