@@ -1,6 +1,6 @@
 The goal of this project is to develop a simple "scanner", The idea is to change channel on which the RX module is receiving by the Arduino and measures the RSSI (Received Signal Strength Intensity) of each 5.8ghz channel.
 
-###This wiki is in a very-early beta state, I'm working on it :)
+**This wiki is in a very-early beta state, I'm working on it :)**
 
 Stages to success:
 
@@ -36,7 +36,7 @@ next, close all again.
 ##STEP2 - Arduino connection
 
 This is the more creative step... follow the image in the [Connection diagram](Connection diagram) section and connect the Arduino and the RX module. This is what I've done, but it's only an idea and it includes some other not-documented modifications (I'm working on the TV out for the next release). 
-###It's important at this point to desolder the dip switch or at least cut the trace on the back of the board!
+**It's important at this point to desolder the dip switch or at least cut the trace on the back of the board!**
 
 ![finished_front](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/Photos/finished_front.jpg)
 ![finished_back](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/Photos/finished_back.jpg)
