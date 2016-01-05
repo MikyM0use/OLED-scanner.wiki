@@ -4,19 +4,18 @@ The goal of this project is to develop a simple "scanner", The idea is to change
 
 Stages to success:
 
-[Connection diagram](#Connection diagram)
+[Connection diagram](#connection-diagram)
 
-[STEP 1 - RX SPI mod](#STEP 1 - RX SPI mod)
+[STEP 1 - RX SPI mod](#step-1---rx-spi-mod)
 
-[STEP2 - Arduino connection](#STEP2 - Arduino connection)
+[STEP2 - Arduino connection](#step2---arduino-connection)
 
-[STEP3 - Voltage divider](#STEP3 - Voltage divider)
+[STEP3 - Voltage divider](#step3---voltage-divider)
 
-[SOFTWARE section](#SOFTWARE section)
+[SOFTWARE section](#software-section)
 
 ##Connection diagram
-
-TODO: more understandable and bigger image... hope this is enough for the moment, sorry!
+hope this image is enough for the moment, sorry!
 ![rx5808_hack1](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/connection_diagram/connections_b1.jpg)
 
 ##STEP 1 - RX SPI mod
