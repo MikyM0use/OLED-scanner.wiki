@@ -1,1 +1,0 @@
-##Schematic of the scanner
