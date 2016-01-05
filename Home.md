@@ -40,7 +40,7 @@ This is the more creative step... follow the image in the [Connection diagram](C
 
 **It's important at this point to desolder the dip switch or at least cut the trace on the back of the board!**
 
-This is what I've done, but it's only an idea and it includes some other not-documented modifications (I'm working on the TV out for the next release)... and yes, it's a mess :)
+Just to let you get an idea of the result, this is what I've done, but keep in mind that this includes some other not-documented mods (I'm working on the TV out for the next release)... and yes, it's a mess full of trying/retrying/solder/desolder :)
 
 
 ![finished_front](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/Photos/finished_front.jpg)
