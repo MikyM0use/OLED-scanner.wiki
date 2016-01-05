@@ -1,20 +1,23 @@
 The goal of this project is to develop a simple "scanner", The idea is to change channel on which the RX module is receiving by the Arduino and measures the RSSI (Received Signal Strength Intensity) of each 5.8ghz channel.
 
+###This wiki is in a very-early beta state, I'm working on it :)
+
 Stages to success:
 
-[Connection diagram](Connection diagram) - General idea
+[Connection diagram](Connection diagram)
 
-[Getting started ](Getting started ) - SPI mod for the RX module
+[STEP 1 - RX SPI mod](STEP 1 - RX SPI mod)
 
-[Arduino connection](Arduino connection) - Controlling the RX by the Arduino and measure the RSSI
+[STEP2 - Arduino connection](STEP2 - Arduino connection)
 
-[Voltage divider](Voltage divider) - Check battery status
+[STEP3 - Voltage divider](STEP3 - Voltage divider)
 
 ##Connection diagram
 
+TODO: more understandable and bigger image... hope this is enough for the moment, sorry!
+![rx5808_hack1](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/connection_diagram/connections_b1.jpg)
 
-
-##Getting started - SPI mod
+##STEP 1 - RX SPI mod
 
 On the RC305 the frequency is changed by using a series of dip switch, but it would be useful if we can change the frequency via software... luckly, the RX module is based on the IC RTC6715, which allows us to use an SPI protocol to change the frequency. But Before that, we need to explain to the RTC6715 to get rid of the dip switch. This is accomplished by removing a resistor inside the RX module...
 
@@ -30,6 +33,15 @@ next, remove the resistor marked by the arrow
 
 next, close all again.
 
-##Arduino connection
+##STEP2 - Arduino connection
 
-##Voltage divider
+This is the more creative step... follow the image in the [Connection diagram](Connection diagram) section and connect the Arduino and the RX module. This is what I've done, but it's only an idea and it includes some other not-documented modifications (I'm working on the TV out for the next release). 
+###It's important at this point to desolder the dip switch or at least cut the trace on the back of the board!
+
+![finished_front](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/Photos/finished_front.jpg)
+![finished_back](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/Photos/finished_back.jpg)
+
+##STEP3 - Voltage divider
+This is an option to get the voltage of the main battery (that can be a 2s or 3s lipo). I think that the simplest solution is to solder a couple of resistor directly on the input jack connection...
+
+![voltage_divider](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/Photos/voltage_divider.jpg)
