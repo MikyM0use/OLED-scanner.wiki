@@ -4,13 +4,15 @@ The goal of this project is to develop a simple "scanner", The idea is to change
 
 Stages to success:
 
-[Connection diagram](Connection diagram)
+[Connection diagram](#Connection diagram)
 
-[STEP 1 - RX SPI mod](STEP 1 - RX SPI mod)
+[STEP 1 - RX SPI mod](#STEP 1 - RX SPI mod)
 
-[STEP2 - Arduino connection](STEP2 - Arduino connection)
+[STEP2 - Arduino connection](#STEP2 - Arduino connection)
 
-[STEP3 - Voltage divider](STEP3 - Voltage divider)
+[STEP3 - Voltage divider](#STEP3 - Voltage divider)
+
+[SOFTWARE section](#SOFTWARE section)
 
 ##Connection diagram
 
@@ -49,3 +51,8 @@ This is what I've done, but it's only an idea and it includes some other not-doc
 This is an option to get the voltage of the main battery (that can be a 2s or 3s lipo). I think that the simplest solution is to solder a couple of resistor directly on the input jack connection...
 
 ![voltage_divider](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/Photos/voltage_divider.jpg)
+
+##SOFTWARE section
+There are basically two modes of functioning, "scanner" and "receiver". In the first you can see the RSSI of each band, the spectrum and a summary of the channels usage, while in the "receiver" mode, the scanner acts like a normal RX with autoscan feature. This is the list of the different screen you have on the scanner mode and on the receiver mode:
+
+![rx5808 scanner](https://dl.dropboxusercontent.com/u/9124521/OLED-scanner/screen_list.jpg)
